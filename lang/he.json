@@ -1,1 +1,7 @@
-{}
+{
+    "TreemapVisualization": {
+        "InvalidApiMethodException": "מתודת API לא תקינה.",
+        "PluginDescription": "הצגת כל דוח ב-Matomo כמפת עץ. יש ללחוץ על סמל מפת העץ בכל דוח כדי לטעון את התצוגה.",
+        "Treemap": "מפת עץ"
+    }
+}
