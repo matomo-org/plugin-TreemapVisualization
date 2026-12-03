@@ -1,1 +1,7 @@
-{}
+{
+    "TreemapVisualization": {
+        "InvalidApiMethodException": "Phương thức API không hợp lệ.",
+        "PluginDescription": "Trực quan hóa bất kỳ báo cáo Matomo nào dưới dạng biểu đồ cây. Nhấp vào biểu tượng biểu đồ cây trong mỗi báo cáo để tải chế độ hiển thị.",
+        "Treemap": "Biểu đồ cây"
+    }
+}
