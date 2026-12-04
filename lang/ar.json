@@ -1,1 +1,7 @@
-{}
+{
+    "TreemapVisualization": {
+        "InvalidApiMethodException": "طريقة API غير صالحة.",
+        "PluginDescription": "اعرض أي تقرير في Matomo كخريطة شجرية. انقر على أيقونة الخريطة الشجرية في كل تقرير لتحميل طريقة العرض.",
+        "Treemap": "خريطة شجرية"
+    }
+}
