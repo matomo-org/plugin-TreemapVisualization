@@ -1,1 +1,7 @@
-{}
+{
+    "TreemapVisualization": {
+        "InvalidApiMethodException": "เมธอด API ไม่ถูกต้อง",
+        "PluginDescription": "แสดงรายงานใดๆ ใน Matomo เป็นแผนภูมิทรีแมป คลิกไอคอนทรีแมปในแต่ละรายงานเพื่อโหลดการแสดงผล",
+        "Treemap": "แผนภูมิทรีแมป"
+    }
+}
