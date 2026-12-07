@@ -1,1 +1,7 @@
-{}
+{
+    "TreemapVisualization": {
+        "InvalidApiMethodException": "Vigane API-meetod.",
+        "PluginDescription": "Visualiseeri Matomos mis tahes aruannet puukaardina. Visualiseeringu laadimiseks klõpsa aruandes puukaardi ikoonil.",
+        "Treemap": "Puukaart"
+    }
+}
