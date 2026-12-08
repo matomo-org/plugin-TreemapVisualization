@@ -1,1 +1,7 @@
-{}
+{
+    "TreemapVisualization": {
+        "InvalidApiMethodException": "Érvénytelen API-metódus.",
+        "PluginDescription": "Jelenítse meg a Matomo bármely jelentését fatérképként. A megjelenítés betöltéséhez kattintson a jelentés Fatérkép ikonjára.",
+        "Treemap": "Fatérkép"
+    }
+}
