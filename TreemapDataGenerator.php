@@ -68,14 +68,14 @@ class TreemapDataGenerator
     /**
      * The available screen width for the treemap visualization.
      *
-     * @var int|string|false|null
+     * @var int|false|null
      */
     private $availableWidth;
 
     /**
      * The available screen height for the treemap visualization.
      *
-     * @var int|string|false|null
+     * @var int|false|null
      */
     private $availableHeight;
 
