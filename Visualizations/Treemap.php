@@ -153,8 +153,8 @@ class Treemap extends Graph
         $availableWidth  = Common::getRequestVar('availableWidth', $availableWidth);
         $availableHeight = Common::getRequestVar('availableHeight', $availableHeight);
 
-        $availableWidth  = is_numeric($availableWidth) ? (int) $availableWidth : false;
-        $availableHeight = is_numeric($availableHeight) ? (int) $availableHeight : false;
+        $availableWidth  = is_numeric($availableWidth) && (int)$availableWidth > 0 ? (int)$availableWidth : false;
+        $availableHeight = is_numeric($availableHeight) && (int)$availableHeight > 0 ? (int)$availableHeight : false;
         $this->generator->setAvailableDimensions($availableWidth, $availableHeight);
 
         $this->assignTemplateVar('availableWidth', $availableWidth);
