@@ -44,6 +44,55 @@ class TreemapDataGeneratorTest extends UnitTestCase
         }
     }
 
+    public function testTruncateBasedOnAvailableSpaceUsesTheAvailableSize(): void
+    {
+        $dataTable = $this->getDataTableWithRows(20);
+
+        $generator = new TreemapDataGenerator('nb_visits', 'visits');
+        $generator->setAvailableDimensions('1000', '1000');
+        $generator->truncateBasedOnAvailableSpace($dataTable);
+
+        $this->assertSame(20, $dataTable->getRowsCount());
+    }
+
+    /**
+     * @dataProvider getInvalidSizes
+     */
+    public function testTruncateBasedOnAvailableSpaceUsesTheDefaultForAnInvalidSize($size): void
+    {
+        $dataTable = $this->getDataTableWithRows(20);
+
+        $generator = new TreemapDataGenerator('nb_visits', 'visits');
+        $generator->setAvailableDimensions($size, $size);
+        $generator->truncateBasedOnAvailableSpace($dataTable);
+
+        $this->assertSame(TreemapDataGenerator::DEFAULT_MAX_ELEMENTS, $dataTable->getRowsCount());
+    }
+
+    public function getInvalidSizes(): array
+    {
+        return array(
+            array(false),
+            array('abc'),
+            array('12px'),
+            array('0'),
+            array('-5'),
+            array('0.5'),
+        );
+    }
+
+    private function getDataTableWithRows(int $count): DataTable
+    {
+        $dataTable = new DataTable();
+        for ($i = 1; $i <= $count; $i++) {
+            $dataTable->addRow(new Row(array(
+                Row::COLUMNS => array('label' => 'row ' . $i, 'nb_visits' => $count + 1 - $i),
+            )));
+        }
+
+        return $dataTable;
+    }
+
     /**
      * Whether a scheme is safe is decided by `UrlHelper::isLookLikeSafeUrl()`, which core tests
      * separately, so the cases below only need to cover allowed and not allowed schemes.
