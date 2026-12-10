@@ -68,14 +68,14 @@ class TreemapDataGenerator
     /**
      * The available screen width for the treemap visualization.
      *
-     * @var int|string|false|null
+     * @var int|false|null
      */
     private $availableWidth;
 
     /**
      * The available screen height for the treemap visualization.
      *
-     * @var int|string|false|null
+     * @var int|false|null
      */
     private $availableHeight;
 
@@ -159,8 +159,8 @@ class TreemapDataGenerator
      */
     public function setAvailableDimensions($availableWidth, $availableHeight)
     {
-        $this->availableWidth  = $availableWidth;
-        $this->availableHeight = $availableHeight;
+        $this->availableWidth  = is_numeric($availableWidth) && (int)$availableWidth > 0 ? (int)$availableWidth : false;
+        $this->availableHeight = is_numeric($availableHeight) && (int)$availableHeight > 0 ? (int)$availableHeight : false;
     }
 
     /**
