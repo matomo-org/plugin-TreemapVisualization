@@ -1,5 +1,6 @@
 {
     "TreemapVisualization": {
+        "InvalidApiMethodException": "Ogiltig API-metod.",
         "PluginDescription": "Visualisera alla rapporter i Matomo som en trädkarta. Klicka på Treemap-ikonen i varje rapport för att ladda visualiseringen.",
         "Treemap": "Trädkarta"
     }
