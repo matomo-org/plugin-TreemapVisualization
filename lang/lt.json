@@ -1,1 +1,7 @@
-{}
+{
+    "TreemapVisualization": {
+        "InvalidApiMethodException": "Netinkamas API metodas.",
+        "PluginDescription": "Atvaizduokite bet kurią Matomo ataskaitą kaip medžio schemos diagramą. Kiekvienoje ataskaitoje spustelėkite medžio schemos diagramos piktogramą, kad įkeltumėte vaizdą.",
+        "Treemap": "Medžio schemos diagrama"
+    }
+}

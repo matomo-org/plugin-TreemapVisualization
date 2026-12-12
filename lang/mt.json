@@ -1,1 +1,7 @@
-{}
+{
+    "TreemapVisualization": {
+        "InvalidApiMethodException": "Metodu tal-API invalidu.",
+        "PluginDescription": "Ara kwalunkwe rapport f'Matomo bħala Treemap. Ikklikkja fuq l-ikona Treemap f'kull rapport biex titgħabba l-viżwalizzazzjoni.",
+        "Treemap": "Treemap"
+    }
+}
