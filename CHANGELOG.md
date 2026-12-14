@@ -1,5 +1,8 @@
 ## Changelog
 
+# 6.0.3
+- Updated translations
+
 # 6.0.2 - 2026-12-14
 - Security improvements
 
