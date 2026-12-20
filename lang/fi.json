@@ -1,5 +1,7 @@
 {
     "TreemapVisualization": {
-        "PluginDescription": "Visualisoi mikä tahansa raportti Matomossa Treemap-muodossa. Lataa visualisointi napsauttamalla kunkin raportin Treemap-kuvaketta."
+        "InvalidApiMethodException": "Virheellinen API-metodi.",
+        "PluginDescription": "Visualisoi mikä tahansa raportti Matomossa Treemap-muodossa. Lataa visualisointi napsauttamalla kunkin raportin Treemap-kuvaketta.",
+        "Treemap": "Treemap"
     }
 }

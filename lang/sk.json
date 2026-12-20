@@ -1,1 +1,7 @@
-{}
+{
+    "TreemapVisualization": {
+        "InvalidApiMethodException": "Neplatná metóda API.",
+        "PluginDescription": "Zobrazte ľubovoľný report Matomo ako stromovú mapu. Kliknutím na ikonu stromovej mapy v reporte načítate vizualizáciu.",
+        "Treemap": "Stromová mapa"
+    }
+}

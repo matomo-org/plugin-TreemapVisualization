@@ -1,1 +1,7 @@
-{}
+{
+    "TreemapVisualization": {
+        "InvalidApiMethodException": "Ógild API aðferð.",
+        "PluginDescription": "Birtu hvaða skýrslu sem er í Matomo sem trjákort. Smelltu á trjákortstáknið í hverri skýrslu til að hlaða framsetningunni.",
+        "Treemap": "Trjákort"
+    }
+}
