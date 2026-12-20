@@ -1,1 +1,7 @@
-{}
+{
+    "TreemapVisualization": {
+        "InvalidApiMethodException": "Neveljavna metoda API-ja.",
+        "PluginDescription": "Prikažite katero koli poročilo Matomo kot drevesni zemljevid. Za nalaganje prikaza kliknite ikono drevesnega zemljevida v poročilu.",
+        "Treemap": "Drevesni zemljevid"
+    }
+}
