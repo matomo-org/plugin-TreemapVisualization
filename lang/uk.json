@@ -1,5 +1,6 @@
 {
     "TreemapVisualization": {
+        "InvalidApiMethodException": "Недійсний метод API.",
         "PluginDescription": "Візуалізуйте будь-який звіт в Matomo у вигляді карти-схеми. Клацніть на піктограму карти в кожному звіті, щоб завантажити візуалізацію.",
         "Treemap": "Карта-схема"
     }
