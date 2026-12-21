@@ -1,1 +1,7 @@
-{}
+{
+    "TreemapVisualization": {
+        "InvalidApiMethodException": "متد API نامعتبر است.",
+        "PluginDescription": "هر گزارش Matomo را به‌شکل نقشهٔ درختی نمایش دهید. برای بارگیری تصویرسازی، روی نماد نقشهٔ درختی در هر گزارش کلیک کنید.",
+        "Treemap": "نقشهٔ درختی"
+    }
+}
