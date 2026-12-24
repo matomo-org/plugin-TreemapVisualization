@@ -1,1 +1,7 @@
-{}
+{
+    "TreemapVisualization": {
+        "InvalidApiMethodException": "O método da API non é válido.",
+        "PluginDescription": "Visualice calquera informe de Matomo como un mapa de árbore. Prema na icona do mapa de árbore de cada informe para cargar a visualización.",
+        "Treemap": "Mapa de árbore"
+    }
+}
